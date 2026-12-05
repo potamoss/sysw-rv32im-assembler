@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tests/*.bin
+tests/*.lst
+.DS_Store
